@@ -33,6 +33,4 @@ FIRST pull the image using the command
 
 Afterward, run
 
-[docker run --env-file .env human434/email_service:latest]# docker-task
-# docker-task
-# docker-task
+[docker run --env-file .env human434/email_service:latest]
